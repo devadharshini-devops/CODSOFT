@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devadharshini M - Portfolio</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+  body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); 
+    color: #e2e8f0;
+  }
+  nav {
+    position: fixed; top: 0; width: 100%; 
+    background: rgba(15, 23, 42, 0.95); 
+    backdrop-filter: blur(10px);
+    padding: 20px; z-index: 1000; text-align: center;
+  }
+  nav a {
+    color: #94a3b8; text-decoration: none; margin: 0 20px;
+    font-weight: 600; font-size: 1.1em; transition: 0.3s;
+  }
+  nav a:hover { color: #38bdf8; }
+  section {
+    min-height: 100vh; 
+    padding: 120px 20px 60px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .container { max-width: 1100px; width: 100%; }
+  .hero { text-align: center; }
+  .logo-icon {
+  width: 220px; 
+  height: 220px; 
+  border-radius: 50%; 
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  margin: 0 auto 35px; 
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.6);
+  border: 6px solid #38bdf8;
+  font-size: 4.5em;
+  font-weight: 800;
+  font-family: 'Courier New', monospace;
+  color: white;
+}
+  
+  .hero h1 { font-size: 3.8em; color: #38bdf8; margin-bottom: 15px; }
+  .hero p { font-size: 1.4em; color: #94a3b8; margin-bottom: 35px; }
+  .btn { 
+    display: inline-block; padding: 16px 40px; 
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: white; border-radius: 12px; text-decoration: none; 
+    margin: 12px; font-weight: 700; font-size: 1.1em;
+    transition: 0.3s;
+  }
+  .btn:hover { transform: translateY(-4px); }
+  h2 { font-size: 2.8em; color: #38bdf8; margin-bottom: 40px; text-align: center; }
+  .about p { 
+    font-size: 1.25em; line-height: 1.9; text-align: center; 
+    max-width: 850px; margin: 0 auto; color: #cbd5e1;
+  }
+  .skills-grid { 
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+    gap: 25px; margin-top: 50px;
+  }
+  .skill { 
+    background: #1e293b; padding: 28px; border-radius: 16px; text-align: center; 
+    border: 2px solid #334155; font-weight: 600; font-size: 1.15em;
+  }
+  .projects-grid { 
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); 
+    gap: 35px; margin-top: 50px;
+  }
+  .project-card { 
+    background: #1e293b; padding: 35px; border-radius: 18px; 
+    border-left: 5px solid #38bdf8;
+  }
+  .project-card h3 { color: #38bdf8; font-size: 1.5em; margin-bottom: 18px; }
+  .project-card p { color: #cbd5e1; line-height: 1.8; margin-bottom: 18px; }
+  .tech { color: #94a3b8; font-weight: 600; }
+  .contact { text-align: center; }
+  .contact p { font-size: 1.35em; margin: 18px 0; color: #cbd5e1; }
+  .contact span { color: #38bdf8; font-weight: 700; }
+  footer { text-align: center; padding: 35px; color: #64748b; background: #0a0f1e; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <div class="container hero">
+    <div class="logo-icon">
+  <span>&lt;/&gt;</span>
+</div>
+    <h1>Devadharshini M</h1>
+    <p>Web Development Intern | Full Stack Enthusiast</p>
+    <a href="resume.pdf" download class="btn">📄 Download Resume</a>
+    <a href="#projects" class="btn">View Projects</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Devadharshini from Erode. I'm a passionate Web Development Intern who loves creating responsive websites. Currently learning Full Stack Development with Python Flask and JavaScript.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Bootstrap 5</div>
+      <div class="skill">Python</div>
+      <div class="skill">Flask</div>
+      <div class="skill">MySQL</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">Responsive Design</div>
+      <div class="skill">Machine Learning</div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>1. AI Shadow IT Detection</h3>
+        <p>ML model to detect unauthorized software in enterprise networks. Uses anomaly detection to identify shadow IT applications and prevent security risks.</p>
+        <p class="tech"><b>Tech:</b> Python, Scikit-learn, Flask, MySQL</p>
+      </div>
+      <div class="project-card">
+        <h3>2. Landscape Website</h3>
+        <p>Multi-page business website with responsive design, image gallery, contact form, and fast loading speed. Mobile-first approach.</p>
+        <p class="tech"><b>Tech:</b> HTML5, CSS3, JavaScript, Bootstrap 5</p>
+      </div>
+      <div class="project-card">
+        <h3>3. Portfolio Website</h3>
+        <p>Professional portfolio with dark theme, smooth scrolling, resume download, and fully responsive layout. Optimized for all devices.</p>
+        <p class="tech"><b>Tech:</b> HTML5, CSS3, JavaScript</p>
+      </div>
+      <div class="project-card">
+        <h3>4. Student Management System</h3>
+        <p>CRUD web app for managing student records. Add, edit, delete students with MySQL database integration and admin dashboard.</p>
+        <p class="tech"><b>Tech:</b> Python Flask, MySQL, HTML, CSS</p>
+      </div>
+      <div class="project-card">
+        <h3>5. Weather App</h3>
+        <p>Real-time weather app using OpenWeather API. Shows temperature, humidity, wind speed with city search and 5-day forecast.</p>
+        <p class="tech"><b>Tech:</b> JavaScript, REST API, HTML, CSS</p>
+      </div>
+      <div class="project-card">
+        <h3>6. Cybersecurity Blog</h3>
+        <p>Educational blog about cybersecurity threats and prevention tips. Clean layout with responsive design for mobile reading.</p>
+        <p class="tech"><b>Tech:</b> HTML5, CSS3, Responsive Design</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact">
+    <h2>Get In Touch</h2>
+    <p><span>Email:</span> devadharshinim7412@gmail.com</p>
+    <p><span>Phone:</span> +91 81489 68006</p>
+    <p><span>Location:</span> Erode, Tamil Nadu</p>
+    <br>
+    <a href="mailto:devadharshinim7412@gmail.com" class="btn">Send Email</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Devadharshini M | Built with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
